@@ -1,4 +1,4 @@
-StudyStack - Java + front-end (tudo nesta pasta)
+StudyStack - Java + front-end
 ================================================
 
 Estrutura
